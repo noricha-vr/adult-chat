@@ -1,6 +1,5 @@
-def main():
-    print("Hello from adult-chat!")
+from ai_chat_cli.cli import main as cli_main
 
 
 if __name__ == "__main__":
-    main()
+    cli_main()
